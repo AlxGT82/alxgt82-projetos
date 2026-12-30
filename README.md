@@ -2,6 +2,12 @@
 
 Indicadores e ferramentas para o NinjaTrader 8, com os arquivos prontos para baixar. As explicações, imagens e opiniões ficam no blog [AlxGT82](https://alxgt82.blogspot.com/).
 
+## Destaque: ALX Vice Control
+
+Painel e executor semiautomático para o NinjaTrader 8, que mostra a operação como uma cidade à noite. Tem modo demonstração, que roda sem o NinjaTrader.
+
+[Baixar](https://github.com/AlxGT82/alxgt82-projetos/releases/download/alx-vice-control/ALX-Vice-Control.zip) ou [ler a história, com imagens](https://alxgt82.blogspot.com/2026/12/alx-vice-control.html).
+
 ## NinjaTrader 8
 
 | Projeto | O que faz | Arquivo | Artigo |
@@ -23,6 +29,7 @@ Indicadores e ferramentas para o NinjaTrader 8, com os arquivos prontos para bai
 ## Antes de usar
 
 - Projetos pessoais, sem garantia. **Teste primeiro na Sim101 ou no Playback.**
+- O **ALX Vice Control** envia ordens sozinho nas séries que você ligar.
 - A **MiniBoleta** e o modo Trade do **MultiChart Workspace** enviam ordens com um clique, sem confirmação.
 - Nada aqui é recomendação de investimento. Futuros podem causar perdas maiores que o depósito.
 - Cada ZIP traz o manual e um `LEIA-ME.txt` com a instalação.
