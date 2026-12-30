@@ -1,6 +1,6 @@
 # AlxGT82 Projetos
 
-Indicadores e ferramentas para o NinjaTrader 8, com os arquivos prontos para baixar. As explicações completas e as opiniões ficam no blog [AlxGT82](https://alxgt82.blogspot.com/).
+Indicadores e ferramentas para o NinjaTrader 8 e apps para o NAS, com os arquivos prontos para baixar. As explicações completas e as opiniões ficam no blog [AlxGT82](https://alxgt82.blogspot.com/).
 
 ## Destaque: ALX Vice Control
 
@@ -175,6 +175,100 @@ Relógio de 24 horas com as sessões das bolsas, no horário de Nova York.
 
 </details>
 
+## Para o NAS (ZimaOS)
+
+### Meu NAS
+
+O cubo de 10 centímetros que roda o blog, os painéis de trading e a minha IA. Com um kit para criar o seu primeiro app no ZimaOS.
+
+[![Quem entra, quem mora e quem sai do meu NAS.](imagens/meu-nas-1.png)](https://alxgt82.blogspot.com/2026/12/o-meu-nas-o-cubinho-que-toca-tudo.html)
+
+<sub>Quem entra, quem mora e quem sai do meu NAS.</sub>
+
+**[Baixar](https://github.com/AlxGT82/alxgt82-projetos/releases/download/meu-nas/Meu-NAS-Kit.zip)** ou [ler o artigo, com o manual](https://alxgt82.blogspot.com/2026/12/o-meu-nas-o-cubinho-que-toca-tudo.html).
+
+<details>
+<summary>Ver mais imagens</summary>
+
+![O painel do ZimaOS, com o consumo do aparelho e parte dos apps. Foto de 30 de dezembro.](imagens/meu-nas-2.jpg)
+
+<sub>O painel do ZimaOS, com o consumo do aparelho e parte dos apps. Foto de 30 de dezembro.</sub>
+
+</details>
+
+### ES Gamma
+
+Painel que mostra onde as opções do S&P 500 podem frear ou acelerar o preço, com indicador para o NinjaTrader 8. Só ajuda visual: não envia ordens.
+
+[![O painel às 2h de 30 de dezembro, com o preço ao vivo do NinjaTrader e os níveis travados desde as 17h10.](imagens/es-gamma-1.jpg)](https://alxgt82.blogspot.com/2026/12/es-gamma.html)
+
+<sub>O painel às 2h de 30 de dezembro, com o preço ao vivo do NinjaTrader e os níveis travados desde as 17h10.</sub>
+
+**[Baixar](https://github.com/AlxGT82/alxgt82-projetos/releases/download/es-gamma/ES-Gamma.zip)** ou [ler o artigo, com o manual](https://alxgt82.blogspot.com/2026/12/es-gamma.html).
+
+<details>
+<summary>Ver mais imagens</summary>
+
+![A análise da IA, a chance de cada nível e o que está pesando em volta. O histórico ainda é pequeno.](imagens/es-gamma-2.jpg)
+
+<sub>A análise da IA, a chance de cada nível e o que está pesando em volta. O histórico ainda é pequeno.</sub>
+
+![As probabilidades, o que falhou no passado e o mapa de calor das maiores do Nasdaq.](imagens/es-gamma-3.jpg)
+
+<sub>As probabilidades, o que falhou no passado e o mapa de calor das maiores do Nasdaq.</sub>
+
+</details>
+
+### Trading Intelligence
+
+Diário e análise de trades do NinjaTrader que roda no seu próprio NAS: importa o CSV, reconstrói os trades e mostra o que o resultado esconde.
+
+[![O dashboard com os meus trades de outubro e novembro de 2026, em contas de avaliação.](imagens/trading-intelligence-1.jpg)](https://alxgt82.blogspot.com/2026/12/trading-intelligence.html)
+
+<sub>O dashboard com os meus trades de outubro e novembro de 2026, em contas de avaliação.</sub>
+
+**[Baixar](https://github.com/AlxGT82/alxgt82-projetos/releases/download/trading-intelligence/Trading-Intelligence.zip)** ou [ler o artigo, com o manual](https://alxgt82.blogspot.com/2026/12/trading-intelligence.html).
+
+<details>
+<summary>Ver mais imagens</summary>
+
+![Desempenho por horário e por duração, com o mapa de disciplina e a revisão do pregão.](imagens/trading-intelligence-2.jpg)
+
+<sub>Desempenho por horário e por duração, com o mapa de disciplina e a revisão do pregão.</sub>
+
+![Os números por trás do resultado: risco, sequências, comprado e vendido, semanas e meses.](imagens/trading-intelligence-3.jpg)
+
+<sub>Os números por trás do resultado: risco, sequências, comprado e vendido, semanas e meses.</sub>
+
+</details>
+
+### Market Hours
+
+As bolsas do mundo em uma página: quem está aberto, quanto falta para abrir ou fechar e um relógio de sessões de 24 horas.
+
+[![Os cartões das bolsas. Foto da página com a hora ajustada para 10h15 de Nova York.](imagens/market-hours-1.jpg)](https://alxgt82.blogspot.com/2026/12/market-hours.html)
+
+<sub>Os cartões das bolsas. Foto da página com a hora ajustada para 10h15 de Nova York.</sub>
+
+**[Baixar](https://github.com/AlxGT82/alxgt82-projetos/releases/download/market-hours/Market-Hours.zip)** ou [ler o artigo, com o manual](https://alxgt82.blogspot.com/2026/12/market-hours.html).
+
+<details>
+<summary>Ver mais imagens</summary>
+
+![O relógio de 24 horas. Cada arco é uma sessão; hora ajustada para 10h15.](imagens/market-hours-2.jpg)
+
+<sub>O relógio de 24 horas. Cada arco é uma sessão; hora ajustada para 10h15.</sub>
+
+![A contagem para o próximo sino e o calendário, com feriados e dias especiais.](imagens/market-hours-3.jpg)
+
+<sub>A contagem para o próximo sino e o calendário, com feriados e dias especiais.</sub>
+
+![A linha do tempo do dia inteiro, em horário universal.](imagens/market-hours-4.jpg)
+
+<sub>A linha do tempo do dia inteiro, em horário universal.</sub>
+
+</details>
+
 ## Outros
 
 ### Journal
@@ -210,10 +304,11 @@ O diário que se escreve sozinho: app para o NAS, Coletor para o PC e extensão 
 - O **ALX Vice Control** envia ordens sozinho nas séries que você ligar.
 - A **MiniBoleta** e o modo Trade do **MultiChart Workspace** enviam ordens com um clique, sem confirmação.
 - Nada aqui é recomendação de investimento. Futuros podem causar perdas maiores que o depósito.
+- Nos apps do NAS, **troque a senha e a chave** do arquivo `.yml` antes de instalar.
 - Cada ZIP traz o manual e um `LEIA-ME.txt` com a instalação.
 
 ## Uso
 
 Não há licença de código aberto. Baixe e use para você; para republicar ou vender, peça antes.
 
-As regras do E-Milhão vêm das aulas do Trading Trinity / NPT Club; o código do indicador é próprio. Código e textos feitos com o Claude, da Anthropic. NinjaTrader é marca da NinjaTrader; estes projetos não têm ligação com a empresa.
+O Market Hours é inspirado no projeto de código aberto [tk512/market-hours](https://github.com/tk512/market-hours); o código é próprio. As regras do E-Milhão vêm das aulas do Trading Trinity / NPT Club; o código do indicador é próprio. Código e textos feitos com o Claude, da Anthropic. NinjaTrader é marca da NinjaTrader; estes projetos não têm ligação com a empresa.
