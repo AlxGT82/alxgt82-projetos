@@ -118,6 +118,33 @@ POC de cada vela e três médias dos POCs, de 8, 21 e 55 velas.
 
 </details>
 
+### ALX POC Direção V2
+
+Bandas e faixa de direção feitas com o POC de cada vela. A banda estreita em tendência e alarga em mercado lateral.
+
+[![Versão final no MES, gráfico de 500 ticks, pregão de 31/12/2026. Horário de Nova York.](imagens/alx-poc-direcao-1.png)](https://alxgt82.blogspot.com/2027/01/alx-poc-direcao-v2.html)
+
+<sub>Versão final no MES, gráfico de 500 ticks, pregão de 31/12/2026. Horário de Nova York.</sub>
+
+**[Baixar](https://github.com/AlxGT82/alxgt82-projetos/releases/download/alx-poc-direcao/ALX-POC-Direcao-V2.zip)** ou [ler o artigo, com o manual](https://alxgt82.blogspot.com/2027/01/alx-poc-direcao-v2.html).
+
+<details>
+<summary>Ver mais imagens</summary>
+
+![O ponto de partida: o canal antigo, todo azul, sem indicar direção.](imagens/alx-poc-direcao-2.png)
+
+<sub>O ponto de partida: o canal antigo, todo azul, sem indicar direção.</sub>
+
+![Como a cor muda. Ilustração com preços simulados.](imagens/alx-poc-direcao-3.png)
+
+<sub>Como a cor muda. Ilustração com preços simulados.</sub>
+
+![A queda da manhã de 31/12, de perto. Os blocos verdes no meio dela são repiques.](imagens/alx-poc-direcao-4.png)
+
+<sub>A queda da manhã de 31/12, de perto. Os blocos verdes no meio dela são repiques.</sub>
+
+</details>
+
 ### ALX Weis Zonas de Volume
 
 Marca a faixa da vela de maior volume de cada onda Weis e apaga a zona quando o preço a vence.
